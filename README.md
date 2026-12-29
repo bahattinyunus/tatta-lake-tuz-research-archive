@@ -1,8 +1,5 @@
 # 🌊 Tatta-Archive: Tuz Gölü Disiplinlerarası Araştırma Deposu
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 <div align="center">
 
 ![Version](https://img.shields.io/badge/versiyon-15.0-ff7597?style=for-the-badge)
